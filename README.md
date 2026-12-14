@@ -27,6 +27,12 @@ fliegt gegen deinen Geist, mit der App oder direkt im Browser. Dafür gehen nur 
 Zeiten an den Server; die Spielstände bleiben auf dem Mac. Mehr dazu im
 [Datenschutz](https://tastenflug.merhi.de/datenschutz).
 
+## Ideen und Unterstützung
+
+Tastenflug ist kostenlos und ohne Werbung. Ideen, Wünsche und Fehler nimmt das Formular auf
+[tastenflug.merhi.de/unterstuetzen](https://tastenflug.merhi.de/unterstuetzen#idee) entgegen (in der App:
+**Hilfe → Idee oder Fehler melden …**). Dort kann man die Weiterentwicklung auch freiwillig unterstützen.
+
 ## Spielstände
 
 Jedes Familienmitglied legt beim Start einen eigenen Spieler an. Die Spielstände liegen auf dem
