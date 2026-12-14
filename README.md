@@ -27,6 +27,13 @@ fliegt gegen deinen Geist, mit der App oder direkt im Browser. Dafür gehen nur 
 Zeiten an den Server; die Spielstände bleiben auf dem Mac. Mehr dazu im
 [Datenschutz](https://tastenflug.de/datenschutz).
 
+## Schulklassen
+
+Lehrkräfte legen auf [tastenflug.de/schule](https://tastenflug.de/schule) eine Klasse an und drucken für
+jedes Kind eine Karte mit QR-Code und Klassencode. Die Kinder tippen auf der Startseite auf
+„Klassencode“ und üben dann an jedem Gerät weiter, in der Schule und zu Hause, in der App oder im
+Browser. Namen gibt es auf dem Server nicht: Die Kinder wählen einen Spielnamen wie „Blaue Eule“.
+
 ## Ideen und Unterstützung
 
 Tastenflug ist kostenlos und ohne Werbung. Ideen, Wünsche und Fehler nimmt das Formular auf
