@@ -4,7 +4,7 @@ Mit zehn Fingern zu den Sternen: Tastenflug bringt Kindern das Zehnfingersystem 
 Tastatur bei. Lektion für Lektion, mit Buchstabenregen, Wörterregen, Diktat, Familien-Duell,
 Sternen und Abzeichen. Jeden Tag zehn Minuten reichen.
 
-[Impressum](https://tastenflug.merhi.de/impressum) · [Datenschutz](https://tastenflug.merhi.de/datenschutz)
+[Impressum](https://tastenflug.de/impressum) · [Datenschutz](https://tastenflug.de/datenschutz)
 
 ## Herunterladen
 
@@ -17,7 +17,7 @@ Sternen und Abzeichen. Jeden Tag zehn Minuten reichen.
 Die App ist signiert und von Apple beglaubigt. Sie läuft auf Macs mit Apple-Chip und auf
 Intel-Macs ab macOS 11 (Big Sur).
 
-Ohne Installation geht es auch im Browser: **[tastenflug.merhi.de](https://tastenflug.merhi.de)**.
+Ohne Installation geht es auch im Browser: **[tastenflug.de](https://tastenflug.de)**.
 Dort bleibt der Fortschritt im jeweiligen Browser.
 
 ## Freunde herausfordern
@@ -25,12 +25,12 @@ Dort bleibt der Fortschritt im jeweiligen Browser.
 Im Familien-Duell entsteht aus deiner besten Fahrt ein Link für Familie und Freunde. Wer ihn öffnet,
 fliegt gegen deinen Geist, mit der App oder direkt im Browser. Dafür gehen nur Spielername, Farbe und
 Zeiten an den Server; die Spielstände bleiben auf dem Mac. Mehr dazu im
-[Datenschutz](https://tastenflug.merhi.de/datenschutz).
+[Datenschutz](https://tastenflug.de/datenschutz).
 
 ## Ideen und Unterstützung
 
 Tastenflug ist kostenlos und ohne Werbung. Ideen, Wünsche und Fehler nimmt das Formular auf
-[tastenflug.merhi.de/unterstuetzen](https://tastenflug.merhi.de/unterstuetzen#idee) entgegen (in der App:
+[tastenflug.de/unterstuetzen](https://tastenflug.de/unterstuetzen#idee) entgegen (in der App:
 **Hilfe → Idee oder Fehler melden …**). Dort kann man die Weiterentwicklung auch freiwillig unterstützen.
 
 ## Spielstände
