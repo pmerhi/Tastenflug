@@ -4,6 +4,8 @@ Mit zehn Fingern zu den Sternen: Tastenflug bringt Kindern das Zehnfingersystem 
 Tastatur bei. Lektion für Lektion, mit Buchstabenregen, Wörterregen, Diktat, Familien-Duell,
 Sternen und Abzeichen. Jeden Tag zehn Minuten reichen.
 
+[Impressum](https://tastenflug.merhi.de/impressum) · [Datenschutz](https://tastenflug.merhi.de/datenschutz)
+
 ## Herunterladen
 
 **[Tastenflug.dmg laden](https://github.com/pmerhi/Tastenflug/releases/latest/download/Tastenflug.dmg)** (neueste Version)
@@ -14,6 +16,16 @@ Sternen und Abzeichen. Jeden Tag zehn Minuten reichen.
 
 Die App ist signiert und von Apple beglaubigt. Sie läuft auf Macs mit Apple-Chip und auf
 Intel-Macs ab macOS 11 (Big Sur).
+
+Ohne Installation geht es auch im Browser: **[tastenflug.merhi.de](https://tastenflug.merhi.de)**.
+Dort bleibt der Fortschritt im jeweiligen Browser.
+
+## Freunde herausfordern
+
+Im Familien-Duell entsteht aus deiner besten Fahrt ein Link für Familie und Freunde. Wer ihn öffnet,
+fliegt gegen deinen Geist, mit der App oder direkt im Browser. Dafür gehen nur Spielername, Farbe und
+Zeiten an den Server; die Spielstände bleiben auf dem Mac. Mehr dazu im
+[Datenschutz](https://tastenflug.merhi.de/datenschutz).
 
 ## Spielstände
 
