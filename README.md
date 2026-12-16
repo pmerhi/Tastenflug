@@ -18,20 +18,26 @@ Die App ist signiert und von Apple beglaubigt. Sie läuft auf Macs mit Apple-Chi
 Intel-Macs ab macOS 11 (Big Sur).
 
 Ohne Installation geht es auch im Browser: **[tastenflug.de](https://tastenflug.de)**.
-Dort bleibt der Fortschritt im jeweiligen Browser.
+Dort bleibt der Fortschritt im jeweiligen Browser, oder er wandert mit dem Flugcode mit.
+
+## Überall weiterspielen
+
+Mit einem Flugcode (Einstellungen → Überall weiterspielen) geht es auf anderen Geräten und bei Freunden
+mit dem eigenen Stand weiter, in der App oder im Browser. Name und Lernstand liegen dann verschlüsselt
+auf dem Server. Ein Konto oder eine E-Mail-Adresse braucht es nicht.
 
 ## Freunde herausfordern
 
 Im Familien-Duell entsteht aus deiner besten Fahrt ein Link für Familie und Freunde. Wer ihn öffnet,
 fliegt gegen deinen Geist, mit der App oder direkt im Browser. Dafür gehen nur Spielername, Farbe und
-Zeiten an den Server; die Spielstände bleiben auf dem Mac. Mehr dazu im
+Zeiten an den Server; die Spielstände bleiben auf dem Mac, solange kein Flugcode eingeschaltet ist. Mehr dazu im
 [Datenschutz](https://tastenflug.de/datenschutz).
 
 ## Schulklassen
 
 Lehrkräfte legen auf [tastenflug.de/schule](https://tastenflug.de/schule) eine Klasse an und drucken für
 jedes Kind eine Karte mit QR-Code und Klassencode. Die Kinder tippen auf der Startseite auf
-„Klassencode“ und üben dann an jedem Gerät weiter, in der Schule und zu Hause, in der App oder im
+„Ich habe einen Code“ und üben dann an jedem Gerät weiter, in der Schule und zu Hause, in der App oder im
 Browser. Namen gibt es auf dem Server nicht: Die Kinder wählen einen Spielnamen wie „Blaue Eule“.
 
 ## Ideen und Unterstützung
