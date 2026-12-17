@@ -39,6 +39,8 @@ Lehrkräfte legen auf [tastenflug.de/schule](https://tastenflug.de/schule) eine 
 jedes Kind eine Karte mit QR-Code und Klassencode. Die Kinder tippen auf der Startseite auf
 „Ich habe einen Code“ und üben dann an jedem Gerät weiter, in der Schule und zu Hause, in der App oder im
 Browser. Namen gibt es auf dem Server nicht: Die Kinder wählen einen Spielnamen wie „Blaue Eule“.
+Im Klassen-Duell tippt die ganze Klasse jede Woche dieselben drei Strecken. Zu sehen sind nur die ersten
+drei Spielnamen und der eigene Platz.
 
 ## Ideen und Unterstützung
 
