@@ -52,7 +52,8 @@ Tastenflug ist kostenlos und ohne Werbung. Ideen, Wünsche und Fehler nimmt das 
 
 Jedes Familienmitglied legt beim Start einen eigenen Spieler an. Die Spielstände liegen auf dem
 Mac im Benutzerordner unter `Library/Application Support/Tastenflug`, mit einer Sicherung für
-jeden Tag (die letzten 30 Tage). Unter **Einstellungen → Daten** lässt sich eine Sicherungsdatei
+jeden Tag (die letzten 30 Tage). In den Spielen zeigt eine Familien-Rangliste die Rekorde der anderen
+Spieler auf diesem Mac. Eltern können sie unter **Einstellungen → Ziele** für jedes Kind ausschalten. Unter **Einstellungen → Daten** lässt sich eine Sicherungsdatei
 speichern und auf einem anderen Mac wieder laden.
 
 ## Updates
